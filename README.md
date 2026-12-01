@@ -4,9 +4,14 @@
 
 **Point & Click · 미스터리 방탈출 웹게임 · 4인 팀 프로젝트**
 
+
 ![THE WITNESS 타이틀 배경](./assets/images/backgrounds/title-bg.png)
 
-**프로젝트 바로가기:** [소스 코드](https://github.com/taenoll/EST-Project02) · [개발 브랜치](https://github.com/taenoll/EST-Project02/tree/develop) · [최종 통합 PR #74](https://github.com/taenoll/EST-Project02/pull/74)
+
+**🎮 [THE WITNESS 플레이하기](https://taenoll.github.io/EST-Project02/)**
+
+[📂 GitHub 저장소](https://github.com/taenoll/EST-Project02) · [👩‍💻 개인 개발 기여](./docs/taenoll-contribution.md) · [🔀 최종 통합 PR #74](https://github.com/taenoll/EST-Project02/pull/74)
+
 
 ## 01. 프로젝트 소개
 
